@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+.vscode/
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+*.user
+*.suo
+*.log
+appsettings.Production.json

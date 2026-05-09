@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/AuthTemplate.Api/AuthTemplate.Api.csproj" />
+  </Folder>
+</Solution>
